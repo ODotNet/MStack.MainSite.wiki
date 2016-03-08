@@ -18,7 +18,11 @@ MStack主站
 什么样的内容是非常受欢迎的: 有一定的思考的内容.
 
 测试站地址: http://www.msdev.niusys.com
+
 正式站地址: http://www.mstack.club
 
 站点发布技术： Jenkins
+
 站点技术: .NET 4.5.1 + ASP.NET MVC 5.2.3
+
+QQ群: 西安.NET技术委员会 272403501

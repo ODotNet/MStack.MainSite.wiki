@@ -1,6 +1,6 @@
 ## 开发环境 ##
 ### 开发工具 ###
-* Visual Studio 2013 或者 Visual Studio 2015(推荐)
+* [Visual Studio 2013](https://github.com/ODotNet/MStack.MainSite/wiki/Use Visual Studio 2013 to Dev) 或者 [Visual Studio 2015](https://github.com/ODotNet/MStack.MainSite/wiki/Use Visual Studio 2015 to Dev)(推荐)
 * GitFlow插件
 * 其他你喜欢的工具
 

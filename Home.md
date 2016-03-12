@@ -1,7 +1,15 @@
-## 欢迎到 M栈俱乐部 MStack.Club ##
+## 写给新手 ##
 
-* [M栈俱乐部说明](https://github.com/ODotNet/MStack.MainSite/wiki/%E9%A1%B9%E7%9B%AE%E5%8F%8A%E7%AB%99%E7%82%B9%E8%AF%B4%E6%98%8E)
-* 我们接受 [pull requests](https://github.com/ODotNet/MStack.MainSite/pulls) .
-* 任何问题可以在 [GitHub Issues](https://github.com/MiniProfiler/dotnet/issues) 报告,  [俱乐部论坛](http://www.mstack.club/forum/)暂时不支持报告.
-* 其他事项请看右侧
+### 项目里程碑计划在哪里? ###
+https://github.com/ODotNet/MStack.MainSite/milestones 
+
+### 如何识别Issue里面的标签 ###
+https://github.com/ODotNet/MStack.MainSite/labels
+
+### Issue是什么? ###
+下面是Issue列表
+https://github.com/ODotNet/MStack.MainSite/issues
+
+Issue的概念等同于JIRA里面的概念, 中文的理解为问题, 是一个统称，其下根据不同的 Label(标签)标识问题的类型，比如常见的 Feature(新功能), But(缺陷), Task(常规任务), 改进(Enhancement)
+
 

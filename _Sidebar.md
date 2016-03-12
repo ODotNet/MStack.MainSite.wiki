@@ -1,5 +1,5 @@
 ## [MStack是什么?](https://github.com/ODotNet/MStack.MainSite/wiki/What-is-MStack) ##
-## 项目招聘 ##
+## [人员招募](https://github.com/ODotNet/MStack.MainSite/issues?q=is%3Aissue+is%3Aopen+label%3A%E4%BA%BA%E5%91%98%E6%8B%9B%E5%8B%9F) ##
 * 架构师 1名
 * .NET开发 3名
 * UI设计 1名

@@ -11,7 +11,7 @@
 * [代码组织](https://github.com/ODotNet/MStack.MainSite/wiki/Code-Organization)
 * [代码规范](https://github.com/ODotNet/MStack.MainSite/wiki/Code-Guide)
 * [代码分支策略](http://www.ruanyifeng.com/blog/2012/07/git.html)
-* [再哪儿选任务](https://github.com/ODotNet/MStack.MainSite/Waiting-Task)
+* [再哪儿选任务](https://github.com/ODotNet/MStack.MainSite/wiki/Waiting-Task)
 * [开发环境](https://github.com/ODotNet/MStack.MainSite/wiki/Dev-Environment)
 * [部署环境](https://github.com/ODotNet/MStack.MainSite/wiki/Deploy-Environment)
 

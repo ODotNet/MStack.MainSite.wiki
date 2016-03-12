@@ -10,7 +10,7 @@ https://github.com/ODotNet/MStack.MainSite/labels
 下面是Issue列表
 https://github.com/ODotNet/MStack.MainSite/issues
 
-[Issue](https://github.com/ODotNet/MStack.MainSite/issues)的概念等同于JIRA里面的概念, 中文的理解为问题, 是一个统称，其下根据不同的 Label(标签)标识问题的类型，比如常见的 [Feature(新功能)](https://github.com/ODotNet/MStack.MainSite/labels/feature%20%E6%96%B0%E5%8A%9F%E8%83%BD), [But(缺陷)](https://github.com/ODotNet/MStack.MainSite/labels/bug%20%E7%BC%BA%E9%99%B7), [Task(常规任务)](https://github.com/ODotNet/MStack.MainSite/labels/Task%20%E4%BB%BB%E5%8A%A1), [改进(Enhancement)](https://github.com/ODotNet/MStack.MainSite/labels/enhancement%20%E6%94%B9%E8%BF%9B)
+[Issue](https://github.com/ODotNet/MStack.MainSite/issues)的概念等同于JIRA里面的概念, 中文的理解为问题, 是一个统称，其下根据不同的 [Label(标签)](https://github.com/ODotNet/MStack.MainSite/labels)标识问题的类型，比如常见的 [Feature(新功能)](https://github.com/ODotNet/MStack.MainSite/labels/feature%20%E6%96%B0%E5%8A%9F%E8%83%BD), [But(缺陷)](https://github.com/ODotNet/MStack.MainSite/labels/bug%20%E7%BC%BA%E9%99%B7), [Task(常规任务)](https://github.com/ODotNet/MStack.MainSite/labels/Task%20%E4%BB%BB%E5%8A%A1), [改进(Enhancement)](https://github.com/ODotNet/MStack.MainSite/labels/enhancement%20%E6%94%B9%E8%BF%9B)
 
 ### 任务的时间安排 ###
 每个Feature都有安排在那个里程碑完成，每个里程碑会有一个到期时间，在每个里程碑的时间到期之后，如果有一个以上的完成任务，我们会按照既定的安排，发布这个里程碑, 将延期的任务推入下一个里程碑处理.

@@ -12,5 +12,7 @@
 * [代码规范](https://github.com/ODotNet/MStack.MainSite/wiki/Issue-Tracking)
 * [代码分支策略](http://www.ruanyifeng.com/blog/2012/07/git.html)
 * [再哪儿选任务](https://github.com/ODotNet/MStack.MainSite/issues)
+* [开发环境](https://github.com/ODotNet/MStack.MainSite/wiki/Dev-Environment)
+* [部署环境](https://github.com/ODotNet/MStack.MainSite/wiki/Deploy-Environment)
 
 ## 文档 ##

@@ -1,5 +1,6 @@
 # MStack #
-* 中文名: M栈技术俱乐部
+
+中文名: M栈技术俱乐部
 
 M的意思目前主要指Microsoft, 网站地址(http://www.mstack.club). 其内容主要围绕微软技术展开。
 

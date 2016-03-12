@@ -15,9 +15,9 @@ https://github.com/ODotNet/MStack.MainSite/issues
 ### 任务的时间安排 ###
 每个Feature都有安排在那个里程碑完成，每个里程碑会有一个到期时间，在每个里程碑的时间到期之后，如果有一个以上的完成任务，我们会按照既定的安排，发布这个里程碑, 将延期的任务推入下一个里程碑处理.
 
-### 里程碑安排 ###
-* 大的里程碑，按1个单位递增, 发布时间节点为按照其小里程碑的时间，动态调整.
-* 小的里程碑, 按0.1个单位递增, 每周为一个小里程碑, 如果当周无任何任务完成，该里程碑延期一周.
+### (里程碑)[https://github.com/ODotNet/MStack.MainSite/milestones]安排 ###
+* 大的(里程碑)[https://github.com/ODotNet/MStack.MainSite/milestones]，按1个单位递增, 发布时间节点为按照其小里程碑的时间，动态调整.
+* 小的(里程碑)[https://github.com/ODotNet/MStack.MainSite/milestones], 按0.1个单位递增, 每周为一个小里程碑, 如果当周无任何任务完成，该里程碑延期一周.
 
 ### 项目需求的确定 ###
 项目的需求通过多方渠道收集，讨论确认之后会先进入[Backlog](https://github.com/ODotNet/MStack.MainSite/labels/Backlog%20%E5%8A%9F%E8%83%BD%E9%A1%B9%E5%88%97%E8%A1%A8),之后再根据项目进度安排具体的时间处理.

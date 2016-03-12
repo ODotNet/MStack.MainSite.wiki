@@ -14,9 +14,8 @@ master分支的代码合并是在develop分支测试完成之后，再合并到m
 
 ## Developer(开发人员) ##
 
-### Visual Studio 2015 ###
+### [Visual Studio 2015](https://github.com/ODotNet/MStack.MainSite/wiki/Use Visual Studio 2015 to Dev)(推荐) ###
 
-
-### Visual Studio 2013 ###
+### [Visual Studio 2013](https://github.com/ODotNet/MStack.MainSite/wiki/Use Visual Studio 2013 to Dev) ###
 
 

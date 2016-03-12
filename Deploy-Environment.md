@@ -5,8 +5,7 @@
 * IIS: IIS 8.5
 
 ### 数据库环境 ###
-开发测试环境: MySql 6.7, 安装在上面的服务器上
-正式环境: 阿里云RDS MySql 6.6, 美国地域(跟服务器在同一个区域, VPC网络(外界无法访问，只能通过服务器))
+* [数据库各环境说明](https://github.com/ODotNet/MStack.MainSite/wiki/Db-Create-and-Update)
 
 ### 发布环境 ###
 发布通过安装在服务器上的Jenkins CI持续发布

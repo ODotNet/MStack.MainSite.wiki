@@ -19,3 +19,6 @@ https://github.com/ODotNet/MStack.MainSite/issues
 
 ### 项目需求的确定 ###
 项目的需求通过多方渠道收集，讨论确认之后会先进入[Backlog](https://github.com/ODotNet/MStack.MainSite/labels/Backlog%20%E5%8A%9F%E8%83%BD%E9%A1%B9%E5%88%97%E8%A1%A8),之后再根据项目进度安排具体的时间处理.
+
+### 关于团队的沟通 ###
+在事情不紧急的情况下，尽量通过Issue来沟通，把自己的问题跟想法阐述清楚，让后通知相关的人来讨论, 非紧急或者必要时刻，尽量减少在线实时沟通，减少打断团队其他成员的正常工作.

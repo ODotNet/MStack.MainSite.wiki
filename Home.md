@@ -1,5 +1,3 @@
-## 写给新手 ##
-
 ### 项目里程碑计划在哪里? ###
 https://github.com/ODotNet/MStack.MainSite/milestones 
 

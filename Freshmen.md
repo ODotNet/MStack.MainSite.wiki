@@ -2,6 +2,7 @@
 
 本贴会指导你如何完成你的第一次Commit(代码提交)
 
+
 ## 代码分支管理 ##
 代码分支管理是我们研发管理工作中一项非常重要的工作, 可以有效协调不同功能模块的并行开发，自从我使用了Git之后，我已经喜欢上了这样的分支管理方式，即使你的项目只有你一个人开发，我也非常建议采取这里建议的分支管理策略来完成你的开发.
 
@@ -12,10 +13,13 @@
 master分支的代码合并是在develop分支测试完成之后，再合并到master分支。
 
 
+
 ## Developer(开发人员) ##
 
-### [Visual Studio 2015](https://github.com/ODotNet/MStack.MainSite/wiki/Use Visual Studio 2015 to Dev)(推荐) ###
+### 我使用[Visual Studio 2015](https://github.com/ODotNet/MStack.MainSite/wiki/Use Visual Studio 2015 to Dev)(推荐) ###
+推荐理由:
+具有更好的Git代码管理支持
 
-### [Visual Studio 2013](https://github.com/ODotNet/MStack.MainSite/wiki/Use Visual Studio 2013 to Dev) ###
+### 我使用[Visual Studio 2013](https://github.com/ODotNet/MStack.MainSite/wiki/Use Visual Studio 2013 to Dev) ###
 
 

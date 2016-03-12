@@ -7,3 +7,6 @@
 ### 数据库工具 ###
 * SQLYog
 * 其他你喜欢的MySql连接工具
+
+### 数据库的创建与更新 ###
+* [数据库的创建于更新](https://github.com/ODotNet/MStack.MainSite/wiki/Db-Create-and-Update)

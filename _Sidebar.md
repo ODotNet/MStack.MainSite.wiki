@@ -1,3 +1,4 @@
+## [MStack是什么?](https://github.com/ODotNet/MStack.MainSite/wiki/what is MStack) ##
 ## 项目招聘 ##
 * 架构师 1名
 * .NET开发 3名
@@ -6,8 +7,6 @@
 * 测试 2名
 
 (以上排名部分先后)
-
-[MStack是什么?](https://github.com/ODotNet/MStack.MainSite/wiki/what is MStack)
 
 ## 项目管理 ##
 * [Road map](https://github.com/ODotNet/MStack.MainSite/wiki/Road map)

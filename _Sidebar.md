@@ -4,7 +4,8 @@
 * UI设计 1名
 * 前端开发 2名
 * 测试 2名
-* (以上排名部分先后)
+
+(以上排名部分先后)
 
 ## 项目管理 ##
 * [Road map](https://github.com/ODotNet/MStack.MainSite/wiki/Road map)

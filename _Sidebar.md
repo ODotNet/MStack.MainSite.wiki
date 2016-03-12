@@ -1,3 +1,9 @@
+## 项目招聘 ##
+* 架构师 1名
+* .NET开发 3名
+* UI设计 1名
+* 前端开发 2名
+
 ## 项目管理 ##
 * [Road map](https://github.com/ODotNet/MStack.MainSite/wiki/Road map)
 * [迭代计划](https://github.com/ODotNet/MStack.MainSite/wiki/Iteration-Plans)

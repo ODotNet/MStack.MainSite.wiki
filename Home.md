@@ -1,6 +1,9 @@
 ### 我是新人，可以指导我怎么参与这个项目么？ ###
 [新人指导](https://github.com/ODotNet/MStack.MainSite/wiki/Freshmen-Guide)
 
+###没有合适的任务怎么办?
+https://github.com/ODotNet/MStack.MainSite/wiki/When-no-Task-for-me
+
 ### 项目里程碑计划在哪里? ###
 https://github.com/ODotNet/MStack.MainSite/milestones 
 

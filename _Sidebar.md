@@ -19,6 +19,7 @@
 * [如何贡献代码](https://github.com/ODotNet/MStack.MainSite/wiki/Code-Tracking)
 * [提交Bug与建议](https://github.com/ODotNet/MStack.MainSite/wiki/Bug-and-Suggestion)
 * [再哪儿选任务](https://github.com/ODotNet/MStack.MainSite/wiki/Waiting-Task)
+* [没有适合我的任务怎么办?](https://github.com/ODotNet/MStack.MainSite/wiki/When-no-Task-for-me)
 
 ## 文档 ##
 * [代码组织](https://github.com/ODotNet/MStack.MainSite/wiki/Code-Organization)

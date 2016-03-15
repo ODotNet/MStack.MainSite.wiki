@@ -28,3 +28,4 @@
 * [开发环境](https://github.com/ODotNet/MStack.MainSite/wiki/Dev-Environment)
 * [部署环境](https://github.com/ODotNet/MStack.MainSite/wiki/Deploy-Environment)
 * [数据库相关](https://github.com/ODotNet/MStack.MainSite/wiki/Db-Create-and-Update)
+* [技术选型](https://github.com/ODotNet/MStack.MainSite/wiki/Related-Technical)
